@@ -1,17 +1,17 @@
 <h1 align="center">Hi, I'm José Reinoso 👋</h1>
-<p align="center"><b>Computer Science Student · Machine Learning & AI · Security</b></p>
+<p align="center"><b>Computer Science Student · Cryptography · Network Security · Intelligent Agents</b></p>
 
 ---
 
-### 🧑‍💻 About me
+### 🔬 Research interests
 
-I'm a Computer Science student focused on **machine learning, deep learning and AI**, with a strong interest in **security**.
+My research interests include **cryptography**, **network security** and **intelligent agents**, and especially the places where they meet: can an AI agent be trusted to make a system more secure?
 
-- 🤖 Training reinforcement learning agents (tabular Q-learning and **Deep Q-Networks**) on Gymnasium environments
-- 🔐 Building and attacking cryptosystems from scratch: **AES, DES and RSA**
-- 🛡️ Researching how far we can trust **LLMs as automated vulnerability fixers**
-- 🗄️ Designing relational databases with **SQL**
-- 🌱 Currently exploring **NLP and Data Science**
+**🔐 Cryptography:** I learn ciphers by building them and then breaking them. I've implemented AES and DES from scratch and attacked them, and I've recovered RSA private keys with Fermat and Pollard's Rho factorization.
+
+**🌐 Network security:** I study how secure systems behave in practice, from client–server communication to wireless networks. I also look at vulnerabilities in real code.
+
+**🤖 Intelligent agents:** I train reinforcement learning agents (Q-learning and Deep Q-Networks), and I measure how much to trust LLM agents that claim they fixed a vulnerability. In my tests, *"I fixed it"* and *"it's actually fixed"* are often two different things.
 
 ### 🛠️ Technologies I've worked with
 
