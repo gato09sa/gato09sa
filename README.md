@@ -7,7 +7,7 @@
 
 My research interests include **cryptography**, **network security** and **intelligent agents**, and especially the places where they meet: can an AI agent be trusted to make a system more secure?
 
-**🔐 Cryptography:** I learn ciphers by building them and then breaking them. I've implemented AES and DES from scratch and attacked them, and I've recovered RSA private keys with Fermat and Pollard's Rho factorization.
+**🔐 Cryptography:** I learn ciphers by building them and then breaking them. My biggest project so far is an experimental paper on **post-quantum TLS 1.3**: how much slower the handshake gets if HQC replaces ML-KEM, and whether the cost comes from the CPU or the network. I've implemented AES and DES from scratch and attacked them, and I've recovered RSA private keys with Fermat and Pollard's Rho factorization.
 
 **🌐 Network security:** I study how secure systems behave in practice, from client–server communication to wireless networks. I also look at vulnerabilities in real code.
 
@@ -23,6 +23,7 @@ My research interests include **cryptography**, **network security** and **intel
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**🏆 Post-Quantum TLS 1.3 (paper)**](https://github.com/gato09sa/tls13-hybrid-hqc-mlkem) | Compares the hybrid key exchanges X25519+HQC and X25519+ML-KEM in TLS 1.3 under emulated RTT and packet loss: 44,800 measured handshakes, a model that splits computation from transport, and all data public. With Daniel Troya | OpenSSL 3.5 · liboqs · netem · Python · Bash |
 | [**LLM Vulnerability Repair**](https://github.com/gato09sa/networks-vulnerability-repair) | Measures *false assurance* when LLMs claim to fix vulnerable code, verifying patches with real exploit tests | Python · OpenAI API · Semgrep · Pytest |
 | [**RL & DQN Agents**](https://github.com/gato09sa/rl-dqn-project01) | Tabular RL and Deep Q-Networks on CartPole, MountainCar and LunarLander | PyTorch · Gymnasium · W&B |
 | [**AES from scratch**](https://github.com/gato09sa/AES-lab) | AES-128/192/256 with no crypto libraries, tested and benchmarked | Python |
